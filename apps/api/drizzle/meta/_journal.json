@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1769474433358,
+      "tag": "0000_nosy_yellowjacket",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1769523124611,
+      "tag": "0001_silky_payback",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1769640844934,
+      "tag": "0002_past_king_bedlam",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1769952828949,
+      "tag": "0003_pink_timeslip",
+      "breakpoints": true
+    }
+  ]
+}

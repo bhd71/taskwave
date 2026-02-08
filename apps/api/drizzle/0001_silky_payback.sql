@@ -1,0 +1,1 @@
+ALTER TABLE `users` ADD `password` varchar(60) NOT NULL;
